@@ -43,7 +43,7 @@ This workflow is ideal for:
 
 To run this workflow successfully, you need:
 
-- An **n8n instance** (cloud or self-hosted)
+- An **[n8n account](https://n8n.partnerlinks.io/om1efg2qgvwi)** (cloud or self-hosted)
 - A **WhatsApp Business API** connection
 - An **OpenAI API key**
 - A **publicly accessible PDF brochure URL**
